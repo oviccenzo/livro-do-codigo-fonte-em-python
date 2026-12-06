@@ -1,1 +1,0 @@
-Pense em python
