@@ -1,0 +1,91 @@
+/usr/local/bin/python3.8 /Users/rlresende/pense_em_python/exemplo.py
+
+========== Testando n = 100 ==========
+Ponto 1: (5763.31, 6130.63)
+Ponto 2: (2109.94, 8909.89)
+Ponto 3: (8543.60, 7888.89)
+Ponto 4: (9717.16, 9496.70)
+Ponto 5: (6808.78, 5297.81)
+
+Menor distancia (Força Bruta): 98.837410
+Tempo Força Bruta: 0.002203 segundos
+Menor distancia (Divide and Conquer): 98.837410
+Tempo Divide and Conquer: 0.000890 segundos
+
+========== Testando n = 500 ==========
+Ponto 1: (852.78, 8124.57)
+Ponto 2: (4505.38, 745.34)
+Ponto 3: (2197.47, 4409.63)
+Ponto 4: (3448.33, 1684.05)
+Ponto 5: (7472.10, 6805.55)
+
+Menor distancia (Força Bruta): 25.532942
+Tempo Força Bruta: 0.066015 segundos
+Menor distancia (Divide and Conquer): 25.532942
+Tempo Divide and Conquer: 0.006183 segundos
+
+========== Testando n = 1000 ==========
+Ponto 1: (7737.89, 920.20)
+Ponto 2: (7302.70, 9656.94)
+Ponto 3: (2321.16, 9669.40)
+Ponto 4: (5061.77, 2771.47)
+Ponto 5: (9213.87, 5726.01)
+
+Menor distancia (Força Bruta): 6.135046
+Tempo Força Bruta: 0.288106 segundos
+Menor distancia (Divide and Conquer): 6.135046
+Tempo Divide and Conquer: 0.013858 segundos
+
+========== Testando n = 2000 ==========
+Ponto 1: (2967.80, 651.01)
+Ponto 2: (255.70, 5406.46)
+Ponto 3: (6628.13, 4359.52)
+Ponto 4: (525.64, 1408.97)
+Ponto 5: (2026.66, 7653.95)
+
+Menor distancia (Força Bruta): 4.227682
+Tempo Força Bruta: 1.331847 segundos
+Menor distancia (Divide and Conquer): 4.227682
+Tempo Divide and Conquer: 0.024417 segundos
+
+========== Testando n = 5000 ==========
+Ponto 1: (6379.77, 5478.17)
+Ponto 2: (1073.57, 9015.12)
+Ponto 3: (1397.25, 3967.26)
+Ponto 4: (2101.97, 7914.09)
+Ponto 5: (8531.41, 3823.13)
+
+Menor distancia (Força Bruta): 1.056078
+Tempo Força Bruta: 5.635225 segundos
+Menor distancia (Divide and Conquer): 1.056078
+Tempo Divide and Conquer: 0.063190 segundos
+
+========== Testando n = 10000 ==========
+Ponto 1: (1722.99, 1161.41)
+Ponto 2: (930.03, 6601.25)
+Ponto 3: (7034.35, 6055.58)
+Ponto 4: (9765.74, 3965.23)
+Ponto 5: (1016.98, 8102.92)
+
+Menor distancia (Força Bruta): 1.064091
+Tempo Força Bruta: 22.678844 segundos
+Menor distancia (Divide and Conquer): 1.064091
+Tempo Divide and Conquer: 0.127697 segundos
+
+========== Testando n = 20000 ==========
+Ponto 1: (7138.65, 2774.54)
+Ponto 2: (3764.94, 2844.20)
+Ponto 3: (452.83, 6917.45)
+Ponto 4: (2599.74, 2053.56)
+Ponto 5: (77.59, 6479.16)
+
+Menor distancia (Força Bruta): 0.282076
+Tempo Força Bruta: 93.609490 segundos
+Menor distancia (Divide and Conquer): 0.282076
+Tempo Divide and Conquer: 0.297826 segundos
+
+========================================
+Resultados dos testes salvos em 'results.csv'
+========================================
+
+Process finished with exit code 0
